@@ -44,10 +44,11 @@ const FAQS = [
         q: 'How are the eggs decorated?',
         a: `Holes and surface patterns are milled into my eggs with a high speed dentist's drill fitted with a diamond bit.
         The calcium carbonate shell is actually very hard and a normal tungsten or high speed steel drill will not touch them.
-        They are decorated with ballpoint, felt tip, gel pen or pencil as appropriate.
+        Lines are drawn with ballpoint, felt tip, gel pen or pencil as appropriate.
+        Some drawings are coloured - usualy with watercolour or acrylic.
         The gilded eggs use 24ct gold leaf applied with special adhesive. This is a very delicate and difficult operation
-        that requires great patience to produce a clean edge. Where needed, I will apply a matt varnish finish to stop smudging
-        of the drawing or damage to the gold leaf. My favourite colouring materials are watercolour and acrylic.`
+        that requires great patience to produce clean edges. Where needed, I will apply a matt varnish finish to stop smudging
+        of the drawing or damage to the gold leaf.`
     },
     {
         q: 'What is RED Art?',
@@ -91,7 +92,7 @@ const FAQS = [
     {
         q: 'Do you do commissions?',
         a: `I love working with an interesting idea - and if you have one, please let me know. 
-        First, I roughly sketch out what the design will look like. This sketch is projected onto a 3D model of the egg so
+        First, I roughly sketch out what the design will look like. This sketch is projected onto a [3D model of the egg](images/beinn_sample.mp4) so
         you can view it thoroughly from all angles before the real egg is started. This is important as the egg shape
         distorts perspective so the design may need tweaking. Next we discuss price, materials and timescales and you decide
         if you want to proceed with the commission. At this point a good faith deposit may be requested and the commision started.\n\n

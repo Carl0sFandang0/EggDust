@@ -345,7 +345,10 @@ const EGGS = [
         title: 'Graffiti',
         note: 'Graffiti I saw in Cyprus',
         img: 'images/greek_graffiti_ink.webp',
-        details: 'Graffiti I saw in Cyprus near the Northern border with Turkey',
+        details: `Graffiti I saw in Cyprus near the Northern border with Turkey. 
+        Its in Greek street wall art style called 'Sixakia Toixou' and it says:
+        \n\nI wonder how many things I had on my mind to tell you.
+        \n\nIn the end, nothing...`,
         keywords: 'northern border turkey foreign'
     },
     {

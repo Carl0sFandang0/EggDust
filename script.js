@@ -4,7 +4,7 @@ if (typeof EGGS === 'undefined') {
 }
 
 
-const EMAIL = 'EggDust@mail.co.uk';
+const EMAIL = 'eggdust@mail.co.uk';
 const SITE_URL = 'https://eggdust.co.uk/';   // the address of the live site (used for the search-engine data below)
 
 // The description of a photo for search engines and screen readers: the title plus the note
